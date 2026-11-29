@@ -1,0 +1,39 @@
+/* Lullock page chrome: a dark room around the canvas, nothing else to look at. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #070818;
+  overflow: hidden;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 42%, #10132e 0%, #070818 70%);
+}
+
+#game {
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  display: block;
+  border-radius: 6px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#game.dragging {
+  cursor: grabbing;
+}
+
+#fallback {
+  display: none;
+  position: absolute;
+  color: #cfd3ee;
+  font: 16px Georgia, serif;
+}
